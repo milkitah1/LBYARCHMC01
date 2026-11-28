@@ -62,14 +62,6 @@ static void printImage(int height, int width, const double* img)
     if (rows < height) printf("...\n");
 }
 
-/* Reads one integer, tolerating commas/whitespace between values */
-static int readInt(int* v)
-{
-    if (scanf(" %d", v) != 1) return 0;
-    scanf(" ,");
-    return 1;
-}
-
 static void benchmark(int height, int width)
 {
     long long n = (long long)height * width, k, errors;
@@ -136,10 +128,11 @@ int main(void)
 
     /* ---------- Part 1: user input ---------- */
     printf("Enter height and width: ");
-    if (!readInt(&height) || !readInt(&width) || height <= 0 || width <= 0) {
+    if (scanf("%d %d", &height, &width) != 2 || height <= 0 || width <= 0) {
         printf("Invalid size.\n");
         return 1;
     }
+    printf("%d x %d\n", height, width);
     n = (long long)height * width;
     in = (unsigned char*)malloc((size_t)n);
     out = (double*)malloc((size_t)n * sizeof(double));
