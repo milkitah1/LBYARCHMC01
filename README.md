@@ -22,9 +22,18 @@ The assembly function uses **scalar SIMD registers** (`XMM0`, `XMM1`) and **scal
 
 ## How to build and run
 
-1. Open `LBYARCHMCO/LBYARCHMCO.slnx` in Visual Studio (x64).
-2. The `.asm` file is assembled with NASM (`C:\NASM\nasm.exe -f win64 ConverterAsm.asm`) as a custom build step.
-3. Build and run. Enter the height and width when asked, for example `3 4`.
+**Requirements**
+- Windows x64
+- Visual Studio 2026 (platform toolset v145) with the "Desktop development with C++" workload
+- NASM installed so that `C:\NASM\nasm.exe` exists
+
+**Steps**
+1. Open `LBYARCHMCO/LBYARCHMCO.slnx` in Visual Studio.
+2. In the toolbar, select **Debug** and **x64**. Other configurations are not set up to assemble the `.asm` file.
+3. Select **Build > Rebuild Solution**. NASM runs as a custom build step.
+4. Press **Ctrl+F5** to run, then enter the height and width, for example `3 4`.
+
+If NASM is installed somewhere else, right-click `ConverterAsm.asm` > **Properties** > **Custom Build Tool** > **General**, and change the path in **Command Line**.
 
 ## Execution time
 
