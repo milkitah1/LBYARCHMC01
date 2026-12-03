@@ -38,6 +38,10 @@ The assembly function uses **scalar SIMD registers** (`XMM0`, `XMM1`) and **scal
 
 If NASM is installed somewhere else, right-click `ConverterAsm.asm` > **Properties** > **Custom Build Tool** > **General**, and change the path in **Command Line**.
 
+## Video demonstration
+
+[Watch: source code, compilation and execution](https://youtu.be/pcSGomjoWZc)
+
 ## Execution time
 
 Each image size was timed **30 times** with random pixel values and the average is shown. One extra warm-up call is made before timing and is not counted. Times are measured with `QueryPerformanceCounter`.
