@@ -1,5 +1,8 @@
 # Grayscale Image Conversion: uint8 → double (C + x86-64 Assembly)
 
+**Names:** John Lloyd Sunga, Israel Lim 
+**Course and Section:** LBYARCH S30B
+
 This program converts a grayscale image from **8-bit unsigned integer** pixels (0–255) to **double-precision float** pixels (0.0–1.0), using
 
 $$f = \frac{i}{255}$$
